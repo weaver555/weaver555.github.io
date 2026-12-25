@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.weaver555.twa",
+    "sha256_cert_fingerprints": ["9E:35:C5:DD:85:95:D1:A9:83:EB:E3:B6:D1:06:4E:0E:3C:22:EB:D6:F4:D2:9B:F7:5D:FC:E6:67:F4:91:D2:ED"]
+  }
+}]
